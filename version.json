@@ -1,1 +1,1 @@
-{"versionCode": 58, "versionName": "1.58", "apkUrl": "https://github.com/ahn216-spec/my-timetable-apk/releases/download/v1.58/Timetable.apk", "sha256": "049c51cb18f0fac692fe0208661c27c8c15ea4f2c22cd2267c0ee38e9b601b3b", "notes": "공개 저장소 자동 배포 단계 추가 (PUBLIC_REPO_TOKEN 있을 때만) [skip ci]"}
+{"versionCode": 59, "versionName": "1.59", "apkUrl": "https://github.com/ahn216-spec/my-timetable-apk/releases/download/v1.59/Timetable.apk", "sha256": "2a3e879ad484da020cd3a703dbdf88a66c04120672b2a5e83d2e421da6272115", "notes": "공강 찾기 선생님 12명·모두 해제, 바로 가기를 공강 찾기·검색으로 변경"}
