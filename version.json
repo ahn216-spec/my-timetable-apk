@@ -1,1 +1,1 @@
-{"versionCode": 60, "versionName": "1.60", "apkUrl": "https://github.com/ahn216-spec/my-timetable-apk/releases/download/v1.60/Timetable.apk", "sha256": "c3e91fffea3d6db19e7bc20d46bb53d9067913f8de0e37d7e124edcfd4a2a5bd", "notes": "뒤로 가기 종료 확인, 아침 요약에 학사일정·기본 8:35, 수업 알람 끄기 단추"}
+{"versionCode": 61, "versionName": "1.61", "apkUrl": "https://github.com/ahn216-spec/my-timetable-apk/releases/download/v1.61/Timetable.apk", "sha256": "5a24a79f4d42f03603bcbf470410ba2ecd9d65a29ca4e3d15c51d0e859dc98c4", "notes": "검색: 교사·학반 주간 시간표와 지금 교시 표시"}
