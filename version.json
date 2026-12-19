@@ -1,1 +1,1 @@
-{"versionCode": 62, "versionName": "1.62", "apkUrl": "https://github.com/ahn216-spec/my-timetable-apk/releases/download/v1.62/Timetable.apk", "sha256": "0d7ea222696db428fd29095710c8f002784392f73d3d8aceee1230573fdc58cb", "notes": "검색 주간 시간표: 행사 파랑, 휴일 빨강, 1~7교시 한 박스 세로 표시"}
+{"versionCode": 63, "versionName": "1.63", "apkUrl": "https://github.com/ahn216-spec/my-timetable-apk/releases/download/v1.63/Timetable.apk", "sha256": "675f736c891a9e2091d02b84ce726efb575cb78de9997ef54e5f5556b34c56ce", "notes": "1.63: 행사 교시 학급 카드에 교과교사 표시, 카드 가운데 정렬"}
