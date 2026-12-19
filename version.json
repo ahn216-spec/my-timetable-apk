@@ -1,1 +1,1 @@
-{"versionCode": 54, "versionName": "1.54", "apkUrl": "https://github.com/ahn216-spec/my-timetable-apk/releases/download/v1.54/Timetable.apk", "notes": "자체 업데이트 기능 추가 (앱 관리 > 앱 업데이트)"}
+{"versionCode": 58, "versionName": "1.58", "apkUrl": "https://github.com/ahn216-spec/my-timetable-apk/releases/download/v1.58/Timetable.apk", "sha256": "049c51cb18f0fac692fe0208661c27c8c15ea4f2c22cd2267c0ee38e9b601b3b", "notes": "공개 저장소 자동 배포 단계 추가 (PUBLIC_REPO_TOKEN 있을 때만) [skip ci]"}
