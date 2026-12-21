@@ -1,1 +1,1 @@
-{"versionCode": 63, "versionName": "1.63", "apkUrl": "https://github.com/ahn216-spec/my-timetable-apk/releases/download/v1.63/Timetable.apk", "sha256": "675f736c891a9e2091d02b84ce726efb575cb78de9997ef54e5f5556b34c56ce", "notes": "1.63: 행사 교시 학급 카드에 교과교사 표시, 카드 가운데 정렬"}
+{"versionCode": 64, "versionName": "1.64", "apkUrl": "https://github.com/ahn216-spec/my-timetable-apk/releases/download/v1.64/Timetable.apk", "sha256": "f1a42a35a48d733b446073933e8e9a7e974d9957adc79bf24f4bb02eed545963", "notes": "1.64: 컴시간 기본 주소를 http로 변경"}
