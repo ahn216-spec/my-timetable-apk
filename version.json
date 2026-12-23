@@ -1,1 +1,1 @@
-{"versionCode": 64, "versionName": "1.64", "apkUrl": "https://github.com/ahn216-spec/my-timetable-apk/releases/download/v1.64/Timetable.apk", "sha256": "f1a42a35a48d733b446073933e8e9a7e974d9957adc79bf24f4bb02eed545963", "notes": "1.64: 컴시간 기본 주소를 http로 변경"}
+{"versionCode": 65, "versionName": "1.65", "apkUrl": "https://github.com/ahn216-spec/my-timetable-apk/releases/download/v1.65/Timetable.apk", "sha256": "3e824cb6d82664644270dca331e5a5fa0823b068bbdbdf81fbbde93482712086", "notes": "1.65: 실시간 현황에 날씨와 눈·비 애니메이션"}
