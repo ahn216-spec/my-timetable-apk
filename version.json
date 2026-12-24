@@ -1,1 +1,1 @@
-{"versionCode": 74, "versionName": "1.74", "apkUrl": "https://github.com/ahn216-spec/my-timetable-apk/releases/download/v1.74/Timetable.apk", "sha256": "2e5a3b52fef44544b89136efad6180be1079f2d6c2474445b857e351a4eb3672", "notes": "1.74: 비슷한 이름 추천, 컴시간 확인 상태와 다시 시도, 바뀐 수업에 원래 수업 표시"}
+{"versionCode": 77, "versionName": "1.77", "apkUrl": "https://github.com/ahn216-spec/my-timetable-apk/releases/download/v1.77/Timetable.apk", "sha256": "8705670f3d79c4cb9588b6518f18c6adc108eba0a9866fdaa9cfbefbeeb52c35", "notes": "1.77: 새로고침(↻)을 누르면 점 4개가 도는 애니메이션으로 표시"}
