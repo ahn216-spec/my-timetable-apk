@@ -1,1 +1,1 @@
-{"versionCode": 68, "versionName": "1.68", "apkUrl": "https://github.com/ahn216-spec/my-timetable-apk/releases/download/v1.68/Timetable.apk", "sha256": "b7bdb5168ed495614724f314e3cc674b1a07e5e0e9b6afc3c20a2d139fd675db", "notes": "1.68: 주간 시간표에 검색 아이콘, 휴일 빨간 세로 박스"}
+{"versionCode": 69, "versionName": "1.69", "apkUrl": "https://github.com/ahn216-spec/my-timetable-apk/releases/download/v1.69/Timetable.apk", "sha256": "29249dae5e29ac32102a738e3d28f35ba25a0ad76e5a4e114cbf3e83a6f81b5a", "notes": "1.69: 큰 위젯을 그날 교시 수(6·7교시)만큼 표시"}
