@@ -1,1 +1,1 @@
-{"versionCode": 69, "versionName": "1.69", "apkUrl": "https://github.com/ahn216-spec/my-timetable-apk/releases/download/v1.69/Timetable.apk", "sha256": "29249dae5e29ac32102a738e3d28f35ba25a0ad76e5a4e114cbf3e83a6f81b5a", "notes": "1.69: 큰 위젯을 그날 교시 수(6·7교시)만큼 표시"}
+{"versionCode": 74, "versionName": "1.74", "apkUrl": "https://github.com/ahn216-spec/my-timetable-apk/releases/download/v1.74/Timetable.apk", "sha256": "2e5a3b52fef44544b89136efad6180be1079f2d6c2474445b857e351a4eb3672", "notes": "1.74: 비슷한 이름 추천, 컴시간 확인 상태와 다시 시도, 바뀐 수업에 원래 수업 표시"}
