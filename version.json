@@ -1,1 +1,1 @@
-{"versionCode": 77, "versionName": "1.77", "apkUrl": "https://github.com/ahn216-spec/my-timetable-apk/releases/download/v1.77/Timetable.apk", "sha256": "8705670f3d79c4cb9588b6518f18c6adc108eba0a9866fdaa9cfbefbeeb52c35", "notes": "1.77: 새로고침(↻)을 누르면 점 4개가 도는 애니메이션으로 표시"}
+{"versionCode": 80, "versionName": "1.80", "apkUrl": "https://github.com/ahn216-spec/my-timetable-apk/releases/download/v1.80/Timetable.apk", "sha256": "f95dfad9b7c5b1a84d44d0c3baf7d22612a00dcfb69adc732b97da7295344a76", "notes": "1.80: 아래 메뉴 아이콘을 새로 그리고, 지금 보는 메뉴는 채워서 표시"}
